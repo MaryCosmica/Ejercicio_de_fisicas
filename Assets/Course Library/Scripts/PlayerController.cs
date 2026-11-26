@@ -43,7 +43,6 @@ public class PlayerController : MonoBehaviour
 
     }
 
-
     void Update()
     {
         float forwardInput = Input.GetAxis("Vertical");
