@@ -12,7 +12,7 @@ public class MovimientoEnemigo : MonoBehaviour
         Player = GameObject.Find("Player");
     }
 
-    
+   
     void Update()
     {
         Vector3 lookDirection = (Player.transform.position - transform.position).normalized;
