@@ -4,16 +4,18 @@ using UnityEngine.Rendering;
 public class PlayerController : MonoBehaviour
 {
     private Rigidbody playerRb;
-    public float speed = 5.0f;
+    private GameObject Puntofocal;
+    public float speed = 2.0f;
     void Start()
     {
-        playerRb = GetComponent<Rigidbody>(); 
+        playerRb = GetComponent<Rigidbody>();
+        Puntofocal = GameObject.Find("Punto focal");
     }
 
     
     void Update()
     {
         float forwardInput = Input.GetAxis("Vertical");
-        playerRb.AddForce(Vector3.forward * speed * forwardInput);
+        playerRb.AddForce(Puntofocal.transform.forward * speed * forwardInput);
     }
 }
